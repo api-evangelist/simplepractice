@@ -84,20 +84,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Simplepractice Domain Security](https://apis.io/security/simplepractice/simplepractice-domain-security/)
-- [Simplepractice Vulnerability Disclosure](https://apis.io/security/simplepractice/simplepractice-vulnerability-disclosure/)
+- [SimplePractice Domain Security](https://apis.io/security/simplepractice/simplepractice-domain-security/)
+- [SimplePractice Vulnerability Disclosure](https://apis.io/security/simplepractice/simplepractice-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Simplepractice Plans Pricing](https://apis.io/plans/simplepractice/simplepractice-plans-pricing/)
+- [SimplePractice Plans Pricing](https://apis.io/plans/simplepractice/simplepractice-plans-pricing/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Simplepractice Finops](https://apis.io/finops/simplepractice/simplepractice-finops/)
+- [SimplePractice Finops](https://apis.io/finops/simplepractice/simplepractice-finops/)
 
 ## Where to find this API
 
@@ -105,20 +105,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.simplepractice.com)
 - [Documentation](https://www.simplepractice.com/press/simplepractice-enterprise-launches-api/)
+- [Pricing](https://www.simplepractice.com/pricing/)
+- [Sign up](https://www.simplepractice.com/sign-up/)
+- [Support](https://support.simplepractice.com/hc/en-us)
+- [Trust centre](https://trust.simplepractice.com/)
+- [Terms of service](https://www.simplepractice.com/terms)
+- [Privacy policy](https://www.simplepractice.com/privacy)
 - [GitHub](https://github.com/simplepractice)
 
 ## API Evangelist rating
 
-**Kin Score 9.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.0** — human-only
 
@@ -143,6 +149,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 9.4** — Health
 
